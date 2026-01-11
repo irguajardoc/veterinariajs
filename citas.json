@@ -1,0 +1,16 @@
+[
+  {
+    "nombre": "Maximo",
+    "edad": "14 años",
+    "tipo": "perro",
+    "color": "cafe",
+    "enfermedad": "vomitos"
+  },
+  {
+    "nombre": "Lupa",
+    "edad": "7 años",
+    "tipo": "perro",
+    "color": "negro",
+    "enfermedad": "cojea"
+  }
+]
